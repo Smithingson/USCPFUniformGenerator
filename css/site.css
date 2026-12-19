@@ -51,6 +51,9 @@ h1 { font: 400 clamp(32px, 3.4vw, 44px)/1 var(--display); letter-spacing: .04em;
 .switch button { font: 600 15px/1 var(--body); border: 0; background: transparent; color: var(--ink); padding: 12px 22px; border-radius: 0; cursor: pointer; }
 .switch button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
 .switch button { text-transform: uppercase; letter-spacing: .1em; font-family: var(--mono); font-size: 13px; }
+.switch button { display: inline-flex; align-items: center; gap: 8px; }
+.switch svg { width: 20px; height: 20px; flex: none; fill: currentColor; }
+.stage .switch { display: none; } /* desktop uses the one in the top bar; phones use this pinned one */
 .switch button:focus-visible, .save:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 
 .grid { display: grid; grid-template-columns: minmax(320px, 560px) minmax(0, 1fr); gap: 28px; align-items: start; }
@@ -157,6 +160,7 @@ footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--line);
   .top-tools { width: 100%; }
   .top .btns { width: 100%; }
   .top .btns .save { flex: 1; }
+  .top .switch { display: none; }
   .grid { display: block; }
   .side { display: contents; }
   .side > * + *, .right { margin-top: 14px; }

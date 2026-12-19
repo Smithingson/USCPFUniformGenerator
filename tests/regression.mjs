@@ -27,7 +27,7 @@ async function open() {
   return p;
 }
 const ready = p => p.waitForFunction(() => !document.getElementById("save").disabled && !document.getElementById("save-sc").disabled, null, { timeout: 30000 });
-const garment = async (p, f) => { await p.click(`#tab-${f}`); await ready(p); };
+const garment = async (p, f) => { await p.click(`.top .switch [data-file="${f}"]`); await ready(p); };
 
 // Tick or untick the item with this label in this section (nth match when a section repeats a label, e.g. "None").
 async function pick(p, section, label, check = true, nth = 0) {
