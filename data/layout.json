@@ -1,0 +1,860 @@
+{
+ "USCPF": {
+  "shirt": [
+   {
+    "section": "GLOVES",
+    "items": [
+     {
+      "name": "OAKLEY GLOVES [BLACK]",
+      "group": "gloves"
+     },
+     {
+      "name": "OAKLEY GLOVES [BROWN]",
+      "group": "gloves",
+      "default": true
+     },
+     {
+      "name": "BERN-FELIX GLOVES [TAN-BLACK]",
+      "group": "gloves"
+     },
+     {
+      "name": "BERN-FELIX GLOVES [DUOTONE]",
+      "group": "gloves"
+     },
+     {
+      "name": "CORPAVOR GLOVES [TAN]",
+      "group": "gloves"
+     },
+     {
+      "name": "CORPAVOR GLOVES [DARK]",
+      "group": "gloves"
+     }
+    ]
+   },
+   {
+    "section": "T-SHIRTS",
+    "items": [
+     {
+      "name": "T-SHIRT [EMS]",
+      "group": "shirt"
+     },
+     {
+      "name": "T-SHIRT [HIST. WENDOVER]",
+      "group": "shirt"
+     },
+     {
+      "name": "T-SHIRT [USCPF]",
+      "group": "shirt"
+     },
+     {
+      "name": "T-SHIRT [USCPF GREEN]",
+      "group": "shirt"
+     },
+     {
+      "name": "T-SHIRT [SPACE FORCE]",
+      "group": "shirt"
+     },
+     {
+      "name": "T-SHIRT [LIFEGUARD]",
+      "group": "shirt"
+     }
+    ]
+   },
+   {
+    "section": "IYELV SHIRTS",
+    "items": [
+     {
+      "name": "IYELV T-SHIRT [GREEN]",
+      "group": "shirt"
+     },
+     {
+      "name": "IYELV TUCKED SHIRT [GREEN]",
+      "group": "shirt"
+     },
+     {
+      "name": "IYELV T-SHIRT [TAN]",
+      "group": "shirt"
+     },
+     {
+      "name": "IYELV TUCKED SHIRT [TAN]",
+      "group": "shirt"
+     },
+     {
+      "name": "IYELV T-SHIRT [BROWN]",
+      "group": "shirt"
+     },
+     {
+      "name": "IYELV TUCKED SHIRT [BROWN]",
+      "group": "shirt"
+     },
+     {
+      "name": "IYELV T-SHIRT [WHITE]",
+      "group": "shirt"
+     },
+     {
+      "name": "IYELV TUCKED SHIRT [WHITE]",
+      "group": "shirt"
+     }
+    ]
+   },
+   {
+    "section": "DOGTAGS",
+    "items": [
+     {
+      "name": "DOGTAGS"
+     }
+    ]
+   },
+   {
+    "section": "POLOS",
+    "items": [
+     {
+      "name": "POLO [GCSA]",
+      "group": "shirt"
+     },
+     {
+      "name": "POLO [WHITE]",
+      "group": "shirt"
+     },
+     {
+      "name": "POLO [GREEN+WHITE]",
+      "group": "shirt"
+     },
+     {
+      "name": "POLO [WHITE 2]",
+      "group": "shirt"
+     },
+     {
+      "name": "POLO [BLUE]",
+      "group": "shirt"
+     }
+    ]
+   },
+   {
+    "section": "CRONKY BUTTON-UPS",
+    "items": [
+     {
+      "name": "CRONKY BUTTONUP [BROWN]",
+      "group": "shirt"
+     },
+     {
+      "name": "CRONKY BUTTONUP [DARK]",
+      "group": "shirt"
+     },
+     {
+      "name": "CRONKY BUTTONUP [BEIGE]",
+      "group": "shirt"
+     },
+     {
+      "name": "CRONKY BUTTONUP [LIGHT]",
+      "group": "shirt",
+      "default": true
+     },
+     {
+      "name": "CRONKY BUTTONUP [DARK BLUE]",
+      "group": "shirt"
+     },
+     {
+      "name": "CRONKY BUTTONUP [LIGHT BLUE]",
+      "group": "shirt"
+     }
+    ]
+   },
+   {
+    "section": "LEO SHIRTS",
+    "items": [
+     {
+      "name": "LEO SHIRT [GCSA]",
+      "group": "shirt"
+     },
+     {
+      "name": "LEO SHIRT [BABY BLUE]",
+      "group": "shirt"
+     },
+     {
+      "name": "LEO SHIRT [DARK BROWN]",
+      "group": "shirt"
+     },
+     {
+      "name": "LEO SHIRT [TAN]",
+      "group": "shirt"
+     }
+    ]
+   },
+   {
+    "section": "TUCKING IN",
+    "notes": [
+     "Picked for you to match the pants."
+    ],
+    "items": [
+     {
+      "name": "HOTWEATHER OCP [TUCKING IN]",
+      "group": "tuck"
+     },
+     {
+      "name": "OCP [TUCKING IN]",
+      "group": "tuck",
+      "default": true
+     },
+     {
+      "name": "MARINE PANTS [TUCKING IN]",
+      "group": "tuck"
+     },
+     {
+      "name": "MCWAB PANTS [BLACK] [TUCKING IN]",
+      "group": "tuck"
+     },
+     {
+      "name": "MCWAB PANTS [BROWN] [TUCKING IN]",
+      "group": "tuck"
+     },
+     {
+      "name": "LOWING CARGOS [TUCKING IN]",
+      "group": "tuck"
+     },
+     {
+      "name": "PAT-GONE PANTS [TAN] [TUCKING IN]",
+      "group": "tuck"
+     },
+     {
+      "name": "PAT-GONE PANTS [BROWN] [TUCKING IN]",
+      "group": "tuck"
+     }
+    ]
+   },
+   {
+    "section": "BELTS",
+    "notes": [
+     "The same belt is picked on the pants."
+    ],
+    "items": [
+     {
+      "name": "ARMY BELT",
+      "group": "belt",
+      "with": [
+       "pants: ARMY BELT"
+      ]
+     },
+     {
+      "name": "POLICE BELT",
+      "group": "belt",
+      "default": true,
+      "with": [
+       "pants: POLICE BELT"
+      ]
+     }
+    ]
+   },
+   {
+    "section": "BELT LOOPS",
+    "notes": [
+     "Picked for you to match the pants."
+    ],
+    "items": [
+     {
+      "name": "PAT-GONE BELT LOOPS [TAN]",
+      "group": "loops"
+     },
+     {
+      "name": "PAT-GONE BELT LOOPS [BROWN]",
+      "group": "loops"
+     },
+     {
+      "name": "LOWING CARGO BELT LOOPS",
+      "group": "loops"
+     },
+     {
+      "name": "MCWAB BELT LOOPS [BROWN]",
+      "group": "loops"
+     },
+     {
+      "name": "MCWAB BELT LOOPS [BLACK]",
+      "group": "loops"
+     },
+     {
+      "name": "MARINE BELT LOOPS",
+      "group": "loops"
+     },
+     {
+      "name": "OCP BELT LOOPS",
+      "group": "loops",
+      "default": true
+     },
+     {
+      "name": "HOTWEATHER OCP BELT LOOPS",
+      "group": "loops"
+     }
+    ]
+   },
+   {
+    "section": "COMBAT SHIRTS & TOPS",
+    "items": [
+     {
+      "name": "MASSIF T-2",
+      "group": "top"
+     },
+     {
+      "name": "CRYE G3",
+      "group": "top"
+     },
+     {
+      "name": "OCP TOP",
+      "group": "top",
+      "with": [
+       "pants: OCP TOP [DROPDOWN]"
+      ]
+     },
+     {
+      "name": "OCP TOP OPENED",
+      "group": "top",
+      "with": [
+       "pants: OCP TOP OPENED [DROPDOWN]"
+      ]
+     },
+     {
+      "name": "HOTWEATHER OCP TOP",
+      "group": "top",
+      "with": [
+       "pants: HOTWEATHER OCP TOP [DROPDOWN]"
+      ]
+     },
+     {
+      "name": "HOTWEATHER OCP TOP OPENED",
+      "group": "top",
+      "with": [
+       "pants: HOTWEATHER OCP TOP OPENED [DROPDOWN]"
+      ]
+     },
+     {
+      "name": "MARPAT TOP",
+      "group": "top",
+      "with": [
+       "pants: MARPAT TOP [DROPDOWN]"
+      ]
+     },
+     {
+      "name": "MARPAT-W TOP",
+      "group": "top",
+      "with": [
+       "pants: MARPAT-W TOP [DROPDOWN]"
+      ]
+     }
+    ]
+   },
+   {
+    "section": "JACKETS",
+    "items": [
+     {
+      "name": "GORPCORP JACKET [BROWN]",
+      "group": "jacket"
+     },
+     {
+      "name": "GORPCORP JACKET [GREEN]",
+      "group": "jacket"
+     },
+     {
+      "name": "PT JACKET [MARINE GREEN]",
+      "group": "jacket"
+     },
+     {
+      "name": "PT JACKET [UNC GRAY]",
+      "group": "jacket"
+     },
+     {
+      "name": "PT JACKET [NEWGEN BLACK]",
+      "group": "jacket"
+     },
+     {
+      "name": "WHITE HOODIE",
+      "group": "jacket",
+      "with": [
+       "shirt: WHITE HOODIE [HOOD]"
+      ]
+     },
+     {
+      "name": "WHITE HOODIE OPENED",
+      "group": "jacket",
+      "with": [
+       "shirt: WHITE HOODIE OPENED [HOOD]"
+      ]
+     },
+     {
+      "name": "BLACK HOODIE",
+      "group": "jacket",
+      "with": [
+       "shirt: BLACK HOODIE [HOOD]"
+      ]
+     },
+     {
+      "name": "BLACK HOODIE OPENED",
+      "group": "jacket",
+      "with": [
+       "shirt: BLACK HOODIE OPENED [HOOD]"
+      ]
+     },
+     {
+      "name": "GREEN HOODIE",
+      "group": "jacket",
+      "with": [
+       "shirt: GREEN HOODIE [HOOD]"
+      ]
+     },
+     {
+      "name": "GREEN HOODIE OPENED",
+      "group": "jacket",
+      "with": [
+       "shirt: GREEN HOODIE OPENED [HOOD]"
+      ]
+     },
+     {
+      "name": "BLUE HOODIE",
+      "group": "jacket",
+      "with": [
+       "shirt: BLUE HOODIE [HOOD]"
+      ]
+     },
+     {
+      "name": "BLUE HOODIE OPENED",
+      "group": "jacket",
+      "with": [
+       "shirt: BLUE HOODIE OPENED [HOOD]"
+      ]
+     },
+     {
+      "name": "MARINE BETA JACKET",
+      "group": "jacket",
+      "with": [
+       "shirt: MARINE BETA JACKET [HOOD]",
+       "pants: MARINE BETA JACKET [DROPDOWN]"
+      ]
+     },
+     {
+      "name": "MARINE BETA JACKET-M",
+      "group": "jacket",
+      "with": [
+       "shirt: MARINE BETA JACKET-M [HOOD]",
+       "pants: MARINE BETA JACKET-M [DROPDOWN]"
+      ]
+     },
+     {
+      "name": "GCSA WINDBREAKER [CUT]",
+      "group": "jacket",
+      "default": true,
+      "with": [
+       "shirt: GCSA WINDBREAKER [CUT] [HOOD]"
+      ]
+     },
+     {
+      "name": "GCSA WINDBREAKER",
+      "group": "jacket",
+      "with": [
+       "shirt: GCSA WINDBREAKER [HOOD]",
+       "pants: GCSA WINDBREAKER [DROPDOWN]"
+      ]
+     },
+     {
+      "name": "SNORKEL COAT",
+      "group": "jacket",
+      "with": [
+       "shirt: SNORKEL COAT [HOOD CUTOUT]",
+       "pants: SNORKEL COAT [DROPDOWN]"
+      ]
+     }
+    ]
+   },
+   {
+    "section": "PATCH RETAINERS",
+    "items": [
+     {
+      "name": "WOODY PATCH RETAINER [CAMO]",
+      "group": "retainer"
+     },
+     {
+      "name": "WOODY PATCH RETAINER [TAN]",
+      "group": "retainer"
+     },
+     {
+      "name": "WOODY PATCH RETAINER [BLACK]",
+      "group": "retainer"
+     }
+    ]
+   },
+   {
+    "section": "VESTS & PACKS",
+    "items": [
+     {
+      "name": "FAUST VEST"
+     },
+     {
+      "name": "FANNY PACK"
+     }
+    ]
+   },
+   {
+    "section": "CARRIERS & LOADOUTS",
+    "items": [
+     {
+      "name": "MSV",
+      "group": "carrier"
+     },
+     {
+      "name": "GENERIC MSV LOADOUT (DO NOT USE WITHOUT THE MSV)"
+     },
+     {
+      "name": "IMTV GEN III",
+      "group": "carrier"
+     },
+     {
+      "name": "GENERIC IMTV LOADOUT 1 (DO NOT USE WITHOUT THE IMTV GEN III)",
+      "group": "imtv-loadout"
+     },
+     {
+      "name": "GENERIC IMTV LOADOUT 2 (DO NOT USE WITHOUT THE IMTV GEN III)",
+      "group": "imtv-loadout"
+     },
+     {
+      "name": "GENERIC IMTV LOADOUT 3 (DO NOT USE WITHOUT THE IMTV GEN III)",
+      "group": "imtv-loadout"
+     },
+     {
+      "name": "GENERIC IMTV LOADOUT 4 (DO NOT USE WITHOUT THE IMTV GEN III)",
+      "group": "imtv-loadout"
+     },
+     {
+      "name": "JAY-PC [MR]",
+      "group": "carrier"
+     },
+     {
+      "name": "FCPC [HR]",
+      "group": "carrier"
+     },
+     {
+      "name": "GENERIC FCPC LOADOUT (DO NOT USE WITHOUT THE FCPC)"
+     },
+     {
+      "name": "LBV",
+      "group": "carrier",
+      "default": true
+     },
+     {
+      "name": "LISS LBV",
+      "group": "carrier"
+     },
+     {
+      "name": "GENERIC LBV LOADOUT (DO NOT USE WITHOUT THE LBV)",
+      "default": true
+     }
+    ]
+   },
+   {
+    "section": "HOODS",
+    "notes": [
+     "Added with their jacket. Untick one to go without the hood."
+    ],
+    "items": [
+     {
+      "name": "SNORKEL COAT [HOOD CUTOUT]"
+     },
+     {
+      "name": "MARINE BETA JACKET [HOOD]"
+     },
+     {
+      "name": "MARINE BETA JACKET-M [HOOD]"
+     },
+     {
+      "name": "BLACK HOODIE [HOOD]"
+     },
+     {
+      "name": "BLACK HOODIE OPENED [HOOD]"
+     },
+     {
+      "name": "GREEN HOODIE [HOOD]"
+     },
+     {
+      "name": "GREEN HOODIE OPENED [HOOD]"
+     },
+     {
+      "name": "BLUE HOODIE [HOOD]"
+     },
+     {
+      "name": "BLUE HOODIE OPENED [HOOD]"
+     },
+     {
+      "name": "WHITE HOODIE [HOOD]"
+     },
+     {
+      "name": "WHITE HOODIE OPENED [HOOD]"
+     },
+     {
+      "name": "GCSA WINDBREAKER [HOOD]"
+     },
+     {
+      "name": "GCSA WINDBREAKER [CUT] [HOOD]",
+      "default": true
+     }
+    ]
+   }
+  ],
+  "pants": [
+   {
+    "section": "FOOTWEAR",
+    "items": [
+     {
+      "name": "ARMY BOOTS",
+      "group": "boots"
+     },
+     {
+      "name": "MERELL QUEBECS (DO NOT USE WITH TUCKED)",
+      "group": "boots",
+      "default": true
+     },
+     {
+      "name": "FOBART [BLACK]",
+      "group": "boots"
+     },
+     {
+      "name": "FOBART [RED]",
+      "group": "boots"
+     },
+     {
+      "name": "HIKING BOOT [BROWN]",
+      "group": "boots"
+     },
+     {
+      "name": "HIKING BOOT [GREEN]",
+      "group": "boots"
+     },
+     {
+      "name": "HIKING BOOT [TAN]",
+      "group": "boots"
+     }
+    ]
+   },
+   {
+    "section": "PANTS",
+    "items": [
+     {
+      "name": "PAT-GONE PANTS [BROWN]",
+      "group": "pants",
+      "with": [
+       "shirt: PAT-GONE PANTS [BROWN] [TUCKING IN]",
+       "shirt: PAT-GONE BELT LOOPS [BROWN]",
+       "pants: PAT-GONE BELT LOOPS [BROWN]"
+      ]
+     },
+     {
+      "name": "PAT-GONE PANTS [TAN]",
+      "group": "pants",
+      "with": [
+       "shirt: PAT-GONE PANTS [TAN] [TUCKING IN]",
+       "shirt: PAT-GONE BELT LOOPS [TAN]",
+       "pants: PAT-GONE BELT LOOPS [TAN]"
+      ]
+     },
+     {
+      "name": "LOWING CARGOS",
+      "group": "pants",
+      "with": [
+       "shirt: LOWING CARGOS [TUCKING IN]",
+       "shirt: LOWING CARGO BELT LOOPS",
+       "pants: LOWING CARGO BELT LOOPS"
+      ]
+     },
+     {
+      "name": "LOWING CARGOS [TUCKED]",
+      "group": "pants",
+      "with": [
+       "shirt: LOWING CARGOS [TUCKING IN]",
+       "shirt: LOWING CARGO BELT LOOPS",
+       "pants: LOWING CARGO BELT LOOPS"
+      ]
+     },
+     {
+      "name": "HOTWEATHER OCP [TUCKED]",
+      "group": "pants",
+      "with": [
+       "shirt: HOTWEATHER OCP [TUCKING IN]",
+       "shirt: HOTWEATHER OCP BELT LOOPS",
+       "pants: HOTWEATHER OCP BELT LOOPS"
+      ]
+     },
+     {
+      "name": "HOTWEATHER OCP",
+      "group": "pants",
+      "with": [
+       "shirt: HOTWEATHER OCP [TUCKING IN]",
+       "shirt: HOTWEATHER OCP BELT LOOPS",
+       "pants: HOTWEATHER OCP BELT LOOPS"
+      ]
+     },
+     {
+      "name": "OCP [TUCKED]",
+      "group": "pants",
+      "with": [
+       "shirt: OCP [TUCKING IN]",
+       "shirt: OCP BELT LOOPS",
+       "pants: OCP BELT LOOPS"
+      ]
+     },
+     {
+      "name": "OCP",
+      "group": "pants",
+      "default": true,
+      "with": [
+       "shirt: OCP [TUCKING IN]",
+       "shirt: OCP BELT LOOPS",
+       "pants: OCP BELT LOOPS"
+      ]
+     },
+     {
+      "name": "MARINE PANTS",
+      "group": "pants",
+      "with": [
+       "shirt: MARINE PANTS [TUCKING IN]",
+       "shirt: MARINE BELT LOOPS",
+       "pants: MARINE BELT LOOPS"
+      ]
+     },
+     {
+      "name": "MCWAB PANTS [BROWN]",
+      "group": "pants",
+      "with": [
+       "shirt: MCWAB PANTS [BROWN] [TUCKING IN]",
+       "shirt: MCWAB BELT LOOPS [BROWN]",
+       "pants: MCWAB BELT LOOPS [BROWN]"
+      ]
+     },
+     {
+      "name": "MCWAB PANTS [BROWN] [TUCKED]",
+      "group": "pants",
+      "with": [
+       "shirt: MCWAB PANTS [BROWN] [TUCKING IN]",
+       "shirt: MCWAB BELT LOOPS [BROWN]",
+       "pants: MCWAB BELT LOOPS [BROWN]"
+      ]
+     },
+     {
+      "name": "MCWAB PANTS [BLACK] [TUCKED]",
+      "group": "pants",
+      "with": [
+       "shirt: MCWAB PANTS [BLACK] [TUCKING IN]",
+       "shirt: MCWAB BELT LOOPS [BLACK]",
+       "pants: MCWAB BELT LOOPS [BLACK]"
+      ]
+     },
+     {
+      "name": "MCWAB PANTS [BLACK]",
+      "group": "pants",
+      "with": [
+       "shirt: MCWAB PANTS [BLACK] [TUCKING IN]",
+       "shirt: MCWAB BELT LOOPS [BLACK]",
+       "pants: MCWAB BELT LOOPS [BLACK]"
+      ]
+     }
+    ]
+   },
+   {
+    "section": "BELTS",
+    "notes": [
+     "The same belt is picked on the shirt."
+    ],
+    "items": [
+     {
+      "name": "ARMY BELT",
+      "group": "belt",
+      "with": [
+       "shirt: ARMY BELT"
+      ]
+     },
+     {
+      "name": "POLICE BELT",
+      "group": "belt",
+      "default": true,
+      "with": [
+       "shirt: POLICE BELT"
+      ]
+     }
+    ]
+   },
+   {
+    "section": "BELT LOOPS",
+    "notes": [
+     "Picked for you to match the pants."
+    ],
+    "items": [
+     {
+      "name": "PAT-GONE BELT LOOPS [TAN]",
+      "group": "loops"
+     },
+     {
+      "name": "PAT-GONE BELT LOOPS [BROWN]",
+      "group": "loops"
+     },
+     {
+      "name": "LOWING CARGO BELT LOOPS",
+      "group": "loops"
+     },
+     {
+      "name": "MCWAB BELT LOOPS [BROWN]",
+      "group": "loops"
+     },
+     {
+      "name": "MCWAB BELT LOOPS [BLACK]",
+      "group": "loops"
+     },
+     {
+      "name": "MARINE BELT LOOPS",
+      "group": "loops"
+     },
+     {
+      "name": "OCP BELT LOOPS",
+      "group": "loops",
+      "default": true
+     },
+     {
+      "name": "HOTWEATHER OCP BELT LOOPS",
+      "group": "loops"
+     }
+    ]
+   },
+   {
+    "section": "DROPDOWNS",
+    "notes": [
+     "Picked for you to match the shirt's top or jacket."
+    ],
+    "items": [
+     {
+      "name": "HOTWEATHER OCP TOP [DROPDOWN]"
+     },
+     {
+      "name": "HOTWEATHER OCP TOP OPENED [DROPDOWN]"
+     },
+     {
+      "name": "OCP TOP [DROPDOWN]"
+     },
+     {
+      "name": "OCP TOP OPENED [DROPDOWN]"
+     },
+     {
+      "name": "MARPAT TOP [DROPDOWN]"
+     },
+     {
+      "name": "MARPAT-W TOP [DROPDOWN]"
+     },
+     {
+      "name": "GCSA WINDBREAKER [DROPDOWN]"
+     },
+     {
+      "name": "SNORKEL COAT [DROPDOWN]"
+     },
+     {
+      "name": "MARINE BETA JACKET [DROPDOWN]"
+     },
+     {
+      "name": "MARINE BETA JACKET-M [DROPDOWN]"
+     }
+    ]
+   }
+  ]
+ }
+}
