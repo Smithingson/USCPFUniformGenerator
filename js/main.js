@@ -283,6 +283,8 @@ function setBranch(b, { defaults = false } = {}) {
   document.querySelectorAll("#branches button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.branch === b)));
   $("defaults").textContent = `Use ${b} defaults`;
   $("defaults").title = `Replace the outfit with the ${b} default uniform on both the shirt and the pants. Your own PNGs stay.`;
+  // A branch with no default items (USCPF starts empty) would only clear the outfit, which Clear all already does.
+  $("defaults").hidden = !GARMENTS.some(g => catalog.garments[g].items.some(l => l.branch === b && l.isDefault));
   if (defaults) outfit.useDefaults(b);
   renderList();
   refresh();

@@ -10,8 +10,7 @@
      },
      {
       "name": "OAKLEY GLOVES [BROWN]",
-      "group": "gloves",
-      "default": true
+      "group": "gloves"
      },
      {
       "name": "BERN-FELIX GLOVES [TAN-BLACK]",
@@ -147,8 +146,7 @@
      },
      {
       "name": "CRONKY BUTTONUP [LIGHT]",
-      "group": "shirt",
-      "default": true
+      "group": "shirt"
      },
      {
       "name": "CRONKY BUTTONUP [DARK BLUE]",
@@ -193,8 +191,7 @@
      },
      {
       "name": "OCP [TUCKING IN]",
-      "group": "tuck",
-      "default": true
+      "group": "tuck"
      },
      {
       "name": "MARINE PANTS [TUCKING IN]",
@@ -238,7 +235,6 @@
      {
       "name": "POLICE BELT",
       "group": "belt",
-      "default": true,
       "with": [
        "pants: POLICE BELT"
       ]
@@ -277,8 +273,7 @@
      },
      {
       "name": "OCP BELT LOOPS",
-      "group": "loops",
-      "default": true
+      "group": "loops"
      },
      {
       "name": "HOTWEATHER OCP BELT LOOPS",
@@ -439,7 +434,6 @@
      {
       "name": "GCSA WINDBREAKER [CUT]",
       "group": "jacket",
-      "default": true,
       "with": [
        "shirt: GCSA WINDBREAKER [CUT] [HOOD]"
       ]
@@ -533,16 +527,14 @@
      },
      {
       "name": "LBV",
-      "group": "carrier",
-      "default": true
+      "group": "carrier"
      },
      {
       "name": "LISS LBV",
       "group": "carrier"
      },
      {
-      "name": "GENERIC LBV LOADOUT (DO NOT USE WITHOUT THE LBV)",
-      "default": true
+      "name": "GENERIC LBV LOADOUT (DO NOT USE WITHOUT THE LBV)"
      }
     ]
    },
@@ -589,8 +581,7 @@
       "name": "GCSA WINDBREAKER [HOOD]"
      },
      {
-      "name": "GCSA WINDBREAKER [CUT] [HOOD]",
-      "default": true
+      "name": "GCSA WINDBREAKER [CUT] [HOOD]"
      }
     ]
    }
@@ -605,8 +596,7 @@
      },
      {
       "name": "MERELL QUEBECS (DO NOT USE WITH TUCKED)",
-      "group": "boots",
-      "default": true
+      "group": "boots"
      },
      {
       "name": "FOBART [BLACK]",
@@ -699,7 +689,6 @@
      {
       "name": "OCP",
       "group": "pants",
-      "default": true,
       "with": [
        "shirt: OCP [TUCKING IN]",
        "shirt: OCP BELT LOOPS",
@@ -769,7 +758,6 @@
      {
       "name": "POLICE BELT",
       "group": "belt",
-      "default": true,
       "with": [
        "shirt: POLICE BELT"
       ]
@@ -808,8 +796,7 @@
      },
      {
       "name": "OCP BELT LOOPS",
-      "group": "loops",
-      "default": true
+      "group": "loops"
      },
      {
       "name": "HOTWEATHER OCP BELT LOOPS",
