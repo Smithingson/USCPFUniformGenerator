@@ -49,13 +49,9 @@ USCPF Uniform Generator Uploads/
 
 Files that break a rule are skipped. The reason is listed in the latest run under the repo's **Actions** tab.
 
-## Setting up the Drive folder
+## The Drive folder
 
-1. Upload the `USCPF Uniform Generator Uploads` folder to Google Drive (drag the whole folder in).
-2. Share it (Viewer) with the same service account the Larovan generator uses.
-3. Paste the folder's id (the last part of its URL) into `DRIVE_FOLDER_ID` in `.github/workflows/pages.yml`.
-4. In this repo's **Settings → Secrets and variables → Actions**, add `GDRIVE_SA_KEY` with the same key as the Larovan repo.
-5. In **Settings → Pages**, set the source to **GitHub Actions**.
+The folder is `USCPF Uniform Generator Uploads` in smithingsonn@gmail.com's Drive, shared (Viewer) with the same service account as the Larovan generator. Its id is in `DRIVE_FOLDER_ID` in `.github/workflows/pages.yml`, and the service account's key is the repo secret `GDRIVE_SA_KEY` (**Settings → Secrets and variables → Actions**). Pages is set to deploy from **GitHub Actions**.
 
 ## How it updates
 

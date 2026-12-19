@@ -36,7 +36,7 @@ jobs:
       - name: Pull creator uploads from Google Drive
         env:
           GDRIVE_SA_KEY: ${{ secrets.GDRIVE_SA_KEY }}
-          DRIVE_FOLDER_ID: ""   # paste the id of the "USCPF Uniform Generator Uploads" Drive folder (from its URL)
+          DRIVE_FOLDER_ID: 140Cyas8LGhXxPErxo__jDuo4FPVXJskB
         run: python scripts/sync_drive.py _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
